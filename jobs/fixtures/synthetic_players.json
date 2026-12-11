@@ -1,0 +1,127 @@
+{
+  "wnba:1001": {
+    "league": "wnba", "id": "1001", "name": "Alpha Williams", "dob": "1990-03-15",
+    "heightIn": 76, "pos": "C",
+    "seasons": {
+      "2015": {"gp": 34, "min": 1100, "pts": 450, "reb": 300, "ast": 60},
+      "2016": {"gp": 36, "min": 1200, "pts": 500, "reb": 350, "ast": 70},
+      "2017": {"gp": 36, "min": 1250, "pts": 550, "reb": 360, "ast": 80},
+      "2018": {"gp": 34, "min": 1100, "pts": 480, "reb": 310, "ast": 65},
+      "2020": {"gp": 22, "min": 700, "pts": 300, "reb": 200, "ast": 40},
+      "2021": {"gp": 32, "min": 1000, "pts": 420, "reb": 270, "ast": 55},
+      "2022": {"gp": 36, "min": 1200, "pts": 510, "reb": 340, "ast": 75},
+      "2023": {"gp": 40, "min": 1350, "pts": 560, "reb": 380, "ast": 85},
+      "2024": {"gp": 40, "min": 1300, "pts": 540, "reb": 360, "ast": 80},
+      "2025": {"gp": 42, "min": 1400, "pts": 600, "reb": 400, "ast": 90},
+      "2026": {"gp": 38, "min": 1250, "pts": 520, "reb": 350, "ast": 78}
+    },
+    "lastTeam": {"id": "1", "seasonYear": 2026, "abbr": "SEA", "name": "Seattle Storm", "color": "2c5235"},
+    "fetchedAt": "2026-12-11T00:00:00Z"
+  },
+  "wnba:1002": {
+    "league": "wnba", "id": "1002", "name": "Beta Johnson", "dob": "1993-07-22",
+    "heightIn": 68, "pos": "G",
+    "seasons": {
+      "2016": {"gp": 30, "min": 900, "pts": 350, "reb": 100, "ast": 150},
+      "2017": {"gp": 34, "min": 1050, "pts": 420, "reb": 120, "ast": 170},
+      "2018": {"gp": 36, "min": 1100, "pts": 460, "reb": 130, "ast": 190},
+      "2019": {"gp": 32, "min": 980, "pts": 400, "reb": 110, "ast": 160},
+      "2020": {"gp": 22, "min": 650, "pts": 260, "reb": 70, "ast": 100},
+      "2021": {"gp": 36, "min": 1100, "pts": 460, "reb": 130, "ast": 180},
+      "2022": {"gp": 36, "min": 1120, "pts": 470, "reb": 135, "ast": 195},
+      "2023": {"gp": 40, "min": 1250, "pts": 530, "reb": 150, "ast": 220},
+      "2024": {"gp": 40, "min": 1300, "pts": 560, "reb": 155, "ast": 230},
+      "2025": {"gp": 42, "min": 1380, "pts": 590, "reb": 160, "ast": 245},
+      "2026": {"gp": 38, "min": 1200, "pts": 510, "reb": 140, "ast": 215}
+    },
+    "lastTeam": {"id": "2", "seasonYear": 2026, "abbr": "LV", "name": "Las Vegas Aces", "color": "000000"},
+    "fetchedAt": "2026-12-11T00:00:00Z"
+  },
+  "wnba:1003": {
+    "league": "wnba", "id": "1003", "name": "Gamma Davis", "dob": "1996-11-05",
+    "heightIn": 71, "pos": "F",
+    "seasons": {
+      "2018": {"gp": 28, "min": 800, "pts": 300, "reb": 180, "ast": 50},
+      "2019": {"gp": 34, "min": 1050, "pts": 400, "reb": 220, "ast": 65},
+      "2020": {"gp": 22, "min": 650, "pts": 240, "reb": 140, "ast": 40},
+      "2021": {"gp": 36, "min": 1100, "pts": 450, "reb": 250, "ast": 70},
+      "2022": {"gp": 36, "min": 1150, "pts": 470, "reb": 260, "ast": 72},
+      "2023": {"gp": 40, "min": 1300, "pts": 530, "reb": 290, "ast": 80},
+      "2024": {"gp": 40, "min": 1280, "pts": 510, "reb": 280, "ast": 78},
+      "2025": {"gp": 42, "min": 1350, "pts": 570, "reb": 310, "ast": 88},
+      "2026": {"gp": 36, "min": 1150, "pts": 490, "reb": 270, "ast": 74}
+    },
+    "lastTeam": {"id": "3", "seasonYear": 2026, "abbr": "NY", "name": "New York Liberty", "color": "86cebc"},
+    "fetchedAt": "2026-12-11T00:00:00Z"
+  },
+  "wnba:1004": {
+    "league": "wnba", "id": "1004", "name": "Delta Martinez", "dob": "1999-02-28",
+    "heightIn": 65, "pos": "G",
+    "seasons": {
+      "2021": {"gp": 30, "min": 900, "pts": 320, "reb": 90, "ast": 140},
+      "2022": {"gp": 36, "min": 1100, "pts": 400, "reb": 110, "ast": 170},
+      "2023": {"gp": 40, "min": 1250, "pts": 480, "reb": 130, "ast": 200},
+      "2024": {"gp": 40, "min": 1280, "pts": 500, "reb": 135, "ast": 210},
+      "2025": {"gp": 42, "min": 1350, "pts": 530, "reb": 142, "ast": 225},
+      "2026": {"gp": 38, "min": 1200, "pts": 480, "reb": 125, "ast": 205}
+    },
+    "lastTeam": {"id": "4", "seasonYear": 2026, "abbr": "CHI", "name": "Chicago Sky", "color": "418fde"},
+    "fetchedAt": "2026-12-11T00:00:00Z"
+  },
+  "nwsl:2001": {
+    "league": "nwsl", "id": "2001", "name": "Epsilon Clarke", "dob": "1991-05-10",
+    "heightIn": 66, "pos": "MF",
+    "seasons": {
+      "2019": {"app": 22, "min": 1980, "goals": 8, "ast": 5, "saves": 0},
+      "2020": {},
+      "2021": {"app": 24, "min": 2160, "goals": 10, "ast": 7, "saves": 0},
+      "2022": {"app": 26, "min": 2340, "goals": 12, "ast": 8, "saves": 0},
+      "2023": {"app": 28, "min": 2520, "goals": 14, "ast": 9, "saves": 0},
+      "2024": {"app": 26, "min": 2340, "goals": 11, "ast": 7, "saves": 0},
+      "2025": {"app": 28, "min": 2520, "goals": 15, "ast": 10, "saves": 0}
+    },
+    "lastTeam": {"id": "10", "seasonYear": 2025, "abbr": "POR", "name": "Portland Thorns", "color": "77212e"},
+    "fetchedAt": "2026-12-11T00:00:00Z"
+  },
+  "nwsl:2002": {
+    "league": "nwsl", "id": "2002", "name": "Zeta Thompson", "dob": "1994-08-19",
+    "heightIn": 63, "pos": "F",
+    "seasons": {
+      "2019": {"app": 20, "min": 1600, "goals": 12, "ast": 4, "saves": 0},
+      "2021": {"app": 22, "min": 1980, "goals": 15, "ast": 5, "saves": 0},
+      "2022": {"app": 24, "min": 2160, "goals": 18, "ast": 6, "saves": 0},
+      "2023": {"app": 26, "min": 2340, "goals": 20, "ast": 8, "saves": 0},
+      "2024": {"app": 24, "min": 2160, "goals": 17, "ast": 6, "saves": 0},
+      "2025": {"app": 26, "min": 2340, "goals": 22, "ast": 9, "saves": 0}
+    },
+    "lastTeam": {"id": "11", "seasonYear": 2025, "abbr": "NJ/NY", "name": "Gotham FC", "color": "002f65"},
+    "fetchedAt": "2026-12-11T00:00:00Z"
+  },
+  "nwsl:2003": {
+    "league": "nwsl", "id": "2003", "name": "Eta Garcia", "dob": "1997-12-01",
+    "heightIn": 69, "pos": "G",
+    "seasons": {
+      "2019": {"app": 18, "min": 1620, "goals": 0, "ast": 0, "saves": 55},
+      "2021": {"app": 22, "min": 1980, "goals": 0, "ast": 0, "saves": 72},
+      "2022": {"app": 26, "min": 2340, "goals": 0, "ast": 0, "saves": 85},
+      "2023": {"app": 28, "min": 2520, "goals": 0, "ast": 0, "saves": 92},
+      "2024": {"app": 26, "min": 2340, "goals": 0, "ast": 0, "saves": 80},
+      "2025": {"app": 28, "min": 2520, "goals": 0, "ast": 0, "saves": 95}
+    },
+    "lastTeam": {"id": "12", "seasonYear": 2025, "abbr": "ORL", "name": "Orlando Pride", "color": "5d2a7a"},
+    "fetchedAt": "2026-12-11T00:00:00Z"
+  },
+  "nwsl:2004": {
+    "league": "nwsl", "id": "2004", "name": "Theta Wilson", "dob": "1992-04-14",
+    "heightIn": 64, "pos": "D",
+    "seasons": {
+      "2021": {"app": 24, "min": 2160, "goals": 2, "ast": 6, "saves": 0},
+      "2022": {"app": 26, "min": 2340, "goals": 3, "ast": 7, "saves": 0},
+      "2023": {"app": 28, "min": 2520, "goals": 4, "ast": 9, "saves": 0},
+      "2024": {"app": 26, "min": 2340, "goals": 3, "ast": 8, "saves": 0},
+      "2025": {"app": 28, "min": 2520, "goals": 5, "ast": 10, "saves": 0}
+    },
+    "lastTeam": {"id": "13", "seasonYear": 2025, "abbr": "NC", "name": "North Carolina Courage", "color": "d4321f"},
+    "fetchedAt": "2026-12-11T00:00:00Z"
+  }
+}
