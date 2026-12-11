@@ -1,0 +1,730 @@
+{
+  "wnba:2026:6": {
+    "id": "6",
+    "seasonYear": 2026,
+    "abbr": "LA",
+    "name": "Los Angeles Sparks",
+    "color": "552583"
+  },
+  "wnba:2026:3": {
+    "id": "3",
+    "seasonYear": 2026,
+    "abbr": "DAL",
+    "name": "Dallas Wings",
+    "color": "002b5c"
+  },
+  "wnba:2026:19": {
+    "id": "19",
+    "seasonYear": 2026,
+    "abbr": "CHI",
+    "name": "Chicago Sky",
+    "color": "5091cd"
+  },
+  "wnba:2026:9": {
+    "id": "9",
+    "seasonYear": 2026,
+    "abbr": "NY",
+    "name": "New York Liberty",
+    "color": "86cebc"
+  },
+  "wnba:2026:8": {
+    "id": "8",
+    "seasonYear": 2026,
+    "abbr": "MIN",
+    "name": "Minnesota Lynx",
+    "color": "266092"
+  },
+  "wnba:2026:17": {
+    "id": "17",
+    "seasonYear": 2026,
+    "abbr": "LV",
+    "name": "Las Vegas Aces",
+    "color": "a7a8aa"
+  },
+  "wnba:2026:11": {
+    "id": "11",
+    "seasonYear": 2026,
+    "abbr": "PHX",
+    "name": "Phoenix Mercury",
+    "color": "3c286e"
+  },
+  "wnba:2026:20": {
+    "id": "20",
+    "seasonYear": 2026,
+    "abbr": "ATL",
+    "name": "Atlanta Dream",
+    "color": "e31837"
+  },
+  "wnba:2026:132052": {
+    "id": "132052",
+    "seasonYear": 2026,
+    "abbr": "POR",
+    "name": "Portland Fire",
+    "color": "cee5eb"
+  },
+  "wnba:2026:16": {
+    "id": "16",
+    "seasonYear": 2026,
+    "abbr": "WSH",
+    "name": "Washington Mystics",
+    "color": "e03a3e"
+  },
+  "wnba:2026:129689": {
+    "id": "129689",
+    "seasonYear": 2026,
+    "abbr": "GS",
+    "name": "Golden State Valkyries",
+    "color": "b38fcf"
+  },
+  "wnba:2026:14": {
+    "id": "14",
+    "seasonYear": 2026,
+    "abbr": "SEA",
+    "name": "Seattle Storm",
+    "color": "2c5235"
+  },
+  "wnba:2026:131935": {
+    "id": "131935",
+    "seasonYear": 2026,
+    "abbr": "TOR",
+    "name": "Toronto Tempo",
+    "color": "33476D"
+  },
+  "wnba:2020:16": {
+    "id": "16",
+    "seasonYear": 2020,
+    "abbr": "WSH",
+    "name": "Washington Mystics",
+    "color": "e03a3e"
+  },
+  "wnba:2026:5": {
+    "id": "5",
+    "seasonYear": 2026,
+    "abbr": "IND",
+    "name": "Indiana Fever",
+    "color": "002d62"
+  },
+  "wnba:2026:18": {
+    "id": "18",
+    "seasonYear": 2026,
+    "abbr": "CON",
+    "name": "Connecticut Sun",
+    "color": "f05023"
+  },
+  "wnba:2025:129689": {
+    "id": "129689",
+    "seasonYear": 2025,
+    "abbr": "GS",
+    "name": "Golden State Valkyries",
+    "color": "b38fcf"
+  },
+  "nwsl:2024:17346": {
+    "id": "17346",
+    "seasonYear": 2024,
+    "abbr": "HOU",
+    "name": "Houston Dash",
+    "color": "ff6900"
+  },
+  "nwsl:2022:15364": {
+    "id": "15364",
+    "seasonYear": 2022,
+    "abbr": "GFC",
+    "name": "Gotham FC",
+    "color": "a9f1fd"
+  },
+  "nwsl:2025:15366": {
+    "id": "15366",
+    "seasonYear": 2025,
+    "abbr": "NC",
+    "name": "North Carolina Courage",
+    "color": "ab0033"
+  },
+  "nwsl:2026:15363": {
+    "id": "15363",
+    "seasonYear": 2026,
+    "abbr": "SEA",
+    "name": "Seattle Reign FC",
+    "color": "292431"
+  },
+  "nwsl:2019:15365": {
+    "id": "15365",
+    "seasonYear": 2019,
+    "abbr": "WAS",
+    "name": "Washington Spirit",
+    "color": "000000"
+  },
+  "nwsl:2026:18206": {
+    "id": "18206",
+    "seasonYear": 2026,
+    "abbr": "ORL",
+    "name": "Orlando Pride",
+    "color": "c5b5f2"
+  },
+  "nwsl:2026:15364": {
+    "id": "15364",
+    "seasonYear": 2026,
+    "abbr": "GFC",
+    "name": "Gotham FC",
+    "color": "a9f1fd"
+  },
+  "nwsl:2023:21423": {
+    "id": "21423",
+    "seasonYear": 2023,
+    "abbr": "SD",
+    "name": "San Diego Wave FC",
+    "color": "032e62"
+  },
+  "nwsl:2026:131562": {
+    "id": "131562",
+    "seasonYear": 2026,
+    "abbr": "BOS",
+    "name": "Boston Legacy FC",
+    "color": "00FF00"
+  },
+  "nwsl:2022:15363": {
+    "id": "15363",
+    "seasonYear": 2022,
+    "abbr": "SEA",
+    "name": "Seattle Reign FC",
+    "color": "292431"
+  },
+  "nwsl:2019:15362": {
+    "id": "15362",
+    "seasonYear": 2019,
+    "abbr": "POR",
+    "name": "Portland Thorns FC",
+    "color": "000000"
+  },
+  "nwsl:2023:15362": {
+    "id": "15362",
+    "seasonYear": 2023,
+    "abbr": "POR",
+    "name": "Portland Thorns FC",
+    "color": "000000"
+  },
+  "nwsl:2026:15360": {
+    "id": "15360",
+    "seasonYear": 2026,
+    "abbr": "CHI",
+    "name": "Chicago Stars FC",
+    "color": "c7102e"
+  },
+  "nwsl:2023:17346": {
+    "id": "17346",
+    "seasonYear": 2023,
+    "abbr": "HOU",
+    "name": "Houston Dash",
+    "color": "ff6900"
+  },
+  "nwsl:2026:15365": {
+    "id": "15365",
+    "seasonYear": 2026,
+    "abbr": "WAS",
+    "name": "Washington Spirit",
+    "color": "000000"
+  },
+  "nwsl:2024:15362": {
+    "id": "15362",
+    "seasonYear": 2024,
+    "abbr": "POR",
+    "name": "Portland Thorns FC",
+    "color": "000000"
+  },
+  "nwsl:2019:17346": {
+    "id": "17346",
+    "seasonYear": 2019,
+    "abbr": "HOU",
+    "name": "Houston Dash",
+    "color": "ff6900"
+  },
+  "nwsl:2023:15360": {
+    "id": "15360",
+    "seasonYear": 2023,
+    "abbr": "CHI",
+    "name": "Chicago Stars FC",
+    "color": "c7102e"
+  },
+  "nwsl:2026:15366": {
+    "id": "15366",
+    "seasonYear": 2026,
+    "abbr": "NC",
+    "name": "North Carolina Courage",
+    "color": "ab0033"
+  },
+  "nwsl:2023:15364": {
+    "id": "15364",
+    "seasonYear": 2023,
+    "abbr": "GFC",
+    "name": "Gotham FC",
+    "color": "a9f1fd"
+  },
+  "nwsl:2021:15366": {
+    "id": "15366",
+    "seasonYear": 2021,
+    "abbr": "NC",
+    "name": "North Carolina Courage",
+    "color": "ab0033"
+  },
+  "nwsl:2025:15365": {
+    "id": "15365",
+    "seasonYear": 2025,
+    "abbr": "WAS",
+    "name": "Washington Spirit",
+    "color": "000000"
+  },
+  "nwsl:2019:18206": {
+    "id": "18206",
+    "seasonYear": 2019,
+    "abbr": "ORL",
+    "name": "Orlando Pride",
+    "color": "c5b5f2"
+  },
+  "nwsl:2022:20907": {
+    "id": "20907",
+    "seasonYear": 2022,
+    "abbr": "KC",
+    "name": "Kansas City Current",
+    "color": "cf3339"
+  },
+  "nwsl:2024:15365": {
+    "id": "15365",
+    "seasonYear": 2024,
+    "abbr": "WAS",
+    "name": "Washington Spirit",
+    "color": "000000"
+  },
+  "nwsl:2026:22187": {
+    "id": "22187",
+    "seasonYear": 2026,
+    "abbr": "BAY",
+    "name": "Bay FC",
+    "color": "ff5049"
+  },
+  "nwsl:2026:15362": {
+    "id": "15362",
+    "seasonYear": 2026,
+    "abbr": "POR",
+    "name": "Portland Thorns FC",
+    "color": "000000"
+  },
+  "nwsl:2022:15362": {
+    "id": "15362",
+    "seasonYear": 2022,
+    "abbr": "POR",
+    "name": "Portland Thorns FC",
+    "color": "000000"
+  },
+  "nwsl:2026:17346": {
+    "id": "17346",
+    "seasonYear": 2026,
+    "abbr": "HOU",
+    "name": "Houston Dash",
+    "color": "ff6900"
+  },
+  "nwsl:2025:19141": {
+    "id": "19141",
+    "seasonYear": 2025,
+    "abbr": "UTA",
+    "name": "Utah Royals",
+    "color": "ae122a"
+  },
+  "nwsl:2026:21422": {
+    "id": "21422",
+    "seasonYear": 2026,
+    "abbr": "LA",
+    "name": "Angel City FC",
+    "color": "202121"
+  },
+  "nwsl:2022:21422": {
+    "id": "21422",
+    "seasonYear": 2022,
+    "abbr": "LA",
+    "name": "Angel City FC",
+    "color": "202121"
+  },
+  "nwsl:2024:18206": {
+    "id": "18206",
+    "seasonYear": 2024,
+    "abbr": "ORL",
+    "name": "Orlando Pride",
+    "color": "c5b5f2"
+  },
+  "nwsl:2024:15363": {
+    "id": "15363",
+    "seasonYear": 2024,
+    "abbr": "SEA",
+    "name": "Seattle Reign FC",
+    "color": "292431"
+  },
+  "nwsl:2021:15363": {
+    "id": "15363",
+    "seasonYear": 2021,
+    "abbr": "SEA",
+    "name": "Seattle Reign FC",
+    "color": "292431"
+  },
+  "nwsl:2026:131563": {
+    "id": "131563",
+    "seasonYear": 2026,
+    "abbr": "DEN",
+    "name": "Denver Summit FC",
+    "color": "20604E"
+  },
+  "nwsl:2019:15363": {
+    "id": "15363",
+    "seasonYear": 2019,
+    "abbr": "SEA",
+    "name": "Seattle Reign FC",
+    "color": "292431"
+  },
+  "nwsl:2026:21423": {
+    "id": "21423",
+    "seasonYear": 2026,
+    "abbr": "SD",
+    "name": "San Diego Wave FC",
+    "color": "032e62"
+  },
+  "nwsl:2025:15362": {
+    "id": "15362",
+    "seasonYear": 2025,
+    "abbr": "POR",
+    "name": "Portland Thorns FC",
+    "color": "000000"
+  },
+  "nwsl:2024:19141": {
+    "id": "19141",
+    "seasonYear": 2024,
+    "abbr": "UTA",
+    "name": "Utah Royals",
+    "color": "ae122a"
+  },
+  "nwsl:2026:20905": {
+    "id": "20905",
+    "seasonYear": 2026,
+    "abbr": "LOU",
+    "name": "Racing Louisville FC",
+    "color": "c5b5f2"
+  },
+  "nwsl:2025:15360": {
+    "id": "15360",
+    "seasonYear": 2025,
+    "abbr": "CHI",
+    "name": "Chicago Stars FC",
+    "color": "c7102e"
+  },
+  "nwsl:2023:15366": {
+    "id": "15366",
+    "seasonYear": 2023,
+    "abbr": "NC",
+    "name": "North Carolina Courage",
+    "color": "ab0033"
+  },
+  "nwsl:2025:21422": {
+    "id": "21422",
+    "seasonYear": 2025,
+    "abbr": "LA",
+    "name": "Angel City FC",
+    "color": "202121"
+  },
+  "nwsl:2019:15366": {
+    "id": "15366",
+    "seasonYear": 2019,
+    "abbr": "NC",
+    "name": "North Carolina Courage",
+    "color": "ab0033"
+  },
+  "nwsl:2024:20907": {
+    "id": "20907",
+    "seasonYear": 2024,
+    "abbr": "KC",
+    "name": "Kansas City Current",
+    "color": "cf3339"
+  },
+  "nwsl:2023:15365": {
+    "id": "15365",
+    "seasonYear": 2023,
+    "abbr": "WAS",
+    "name": "Washington Spirit",
+    "color": "000000"
+  },
+  "nwsl:2024:15360": {
+    "id": "15360",
+    "seasonYear": 2024,
+    "abbr": "CHI",
+    "name": "Chicago Stars FC",
+    "color": "c7102e"
+  },
+  "nwsl:2024:20905": {
+    "id": "20905",
+    "seasonYear": 2024,
+    "abbr": "LOU",
+    "name": "Racing Louisville FC",
+    "color": "c5b5f2"
+  },
+  "nwsl:2024:21422": {
+    "id": "21422",
+    "seasonYear": 2024,
+    "abbr": "LA",
+    "name": "Angel City FC",
+    "color": "202121"
+  },
+  "nwsl:2026:20907": {
+    "id": "20907",
+    "seasonYear": 2026,
+    "abbr": "KC",
+    "name": "Kansas City Current",
+    "color": "cf3339"
+  },
+  "nwsl:2022:21423": {
+    "id": "21423",
+    "seasonYear": 2022,
+    "abbr": "SD",
+    "name": "San Diego Wave FC",
+    "color": "032e62"
+  },
+  "nwsl:2026:19141": {
+    "id": "19141",
+    "seasonYear": 2026,
+    "abbr": "UTA",
+    "name": "Utah Royals",
+    "color": "ae122a"
+  },
+  "nwsl:2025:22187": {
+    "id": "22187",
+    "seasonYear": 2025,
+    "abbr": "BAY",
+    "name": "Bay FC",
+    "color": "ff5049"
+  },
+  "nwsl:2025:17346": {
+    "id": "17346",
+    "seasonYear": 2025,
+    "abbr": "HOU",
+    "name": "Houston Dash",
+    "color": "ff6900"
+  },
+  "nwsl:2021:17346": {
+    "id": "17346",
+    "seasonYear": 2021,
+    "abbr": "HOU",
+    "name": "Houston Dash",
+    "color": "ff6900"
+  },
+  "nwsl:2023:18206": {
+    "id": "18206",
+    "seasonYear": 2023,
+    "abbr": "ORL",
+    "name": "Orlando Pride",
+    "color": "c5b5f2"
+  },
+  "nwsl:2019:15364": {
+    "id": "15364",
+    "seasonYear": 2019,
+    "abbr": "GFC",
+    "name": "Gotham FC",
+    "color": "a9f1fd"
+  },
+  "nwsl:2021:15364": {
+    "id": "15364",
+    "seasonYear": 2021,
+    "abbr": "GFC",
+    "name": "Gotham FC",
+    "color": "a9f1fd"
+  },
+  "nwsl:2025:15363": {
+    "id": "15363",
+    "seasonYear": 2025,
+    "abbr": "SEA",
+    "name": "Seattle Reign FC",
+    "color": "292431"
+  },
+  "nwsl:2022:15365": {
+    "id": "15365",
+    "seasonYear": 2022,
+    "abbr": "WAS",
+    "name": "Washington Spirit",
+    "color": "000000"
+  },
+  "nwsl:2025:20905": {
+    "id": "20905",
+    "seasonYear": 2025,
+    "abbr": "LOU",
+    "name": "Racing Louisville FC",
+    "color": "c5b5f2"
+  },
+  "nwsl:2023:20905": {
+    "id": "20905",
+    "seasonYear": 2023,
+    "abbr": "LOU",
+    "name": "Racing Louisville FC",
+    "color": "c5b5f2"
+  },
+  "nwsl:2022:18206": {
+    "id": "18206",
+    "seasonYear": 2022,
+    "abbr": "ORL",
+    "name": "Orlando Pride",
+    "color": "c5b5f2"
+  },
+  "nwsl:2021:15362": {
+    "id": "15362",
+    "seasonYear": 2021,
+    "abbr": "POR",
+    "name": "Portland Thorns FC",
+    "color": "000000"
+  },
+  "nwsl:2025:20907": {
+    "id": "20907",
+    "seasonYear": 2025,
+    "abbr": "KC",
+    "name": "Kansas City Current",
+    "color": "cf3339"
+  },
+  "nwsl:2019:19141": {
+    "id": "19141",
+    "seasonYear": 2019,
+    "abbr": "UTA",
+    "name": "Utah Royals",
+    "color": "ae122a"
+  },
+  "nwsl:2022:15366": {
+    "id": "15366",
+    "seasonYear": 2022,
+    "abbr": "NC",
+    "name": "North Carolina Courage",
+    "color": "ab0033"
+  },
+  "nwsl:2022:17346": {
+    "id": "17346",
+    "seasonYear": 2022,
+    "abbr": "HOU",
+    "name": "Houston Dash",
+    "color": "ff6900"
+  },
+  "nwsl:2023:21422": {
+    "id": "21422",
+    "seasonYear": 2023,
+    "abbr": "LA",
+    "name": "Angel City FC",
+    "color": "202121"
+  },
+  "nwsl:2023:20907": {
+    "id": "20907",
+    "seasonYear": 2023,
+    "abbr": "KC",
+    "name": "Kansas City Current",
+    "color": "cf3339"
+  },
+  "nwsl:2021:15365": {
+    "id": "15365",
+    "seasonYear": 2021,
+    "abbr": "WAS",
+    "name": "Washington Spirit",
+    "color": "000000"
+  },
+  "nwsl:2025:21423": {
+    "id": "21423",
+    "seasonYear": 2025,
+    "abbr": "SD",
+    "name": "San Diego Wave FC",
+    "color": "032e62"
+  },
+  "nwsl:2021:20905": {
+    "id": "20905",
+    "seasonYear": 2021,
+    "abbr": "LOU",
+    "name": "Racing Louisville FC",
+    "color": "c5b5f2"
+  },
+  "nwsl:2022:15360": {
+    "id": "15360",
+    "seasonYear": 2022,
+    "abbr": "CHI",
+    "name": "Chicago Stars FC",
+    "color": "c7102e"
+  },
+  "nwsl:2023:15363": {
+    "id": "15363",
+    "seasonYear": 2023,
+    "abbr": "SEA",
+    "name": "Seattle Reign FC",
+    "color": "292431"
+  },
+  "nwsl:2025:18206": {
+    "id": "18206",
+    "seasonYear": 2025,
+    "abbr": "ORL",
+    "name": "Orlando Pride",
+    "color": "c5b5f2"
+  },
+  "nwsl:2024:21423": {
+    "id": "21423",
+    "seasonYear": 2024,
+    "abbr": "SD",
+    "name": "San Diego Wave FC",
+    "color": "032e62"
+  },
+  "nwsl:2024:15364": {
+    "id": "15364",
+    "seasonYear": 2024,
+    "abbr": "GFC",
+    "name": "Gotham FC",
+    "color": "a9f1fd"
+  },
+  "nwsl:2021:20907": {
+    "id": "20907",
+    "seasonYear": 2021,
+    "abbr": "KC",
+    "name": "Kansas City Current",
+    "color": "cf3339"
+  },
+  "nwsl:2025:15364": {
+    "id": "15364",
+    "seasonYear": 2025,
+    "abbr": "GFC",
+    "name": "Gotham FC",
+    "color": "a9f1fd"
+  },
+  "nwsl:2024:15366": {
+    "id": "15366",
+    "seasonYear": 2024,
+    "abbr": "NC",
+    "name": "North Carolina Courage",
+    "color": "ab0033"
+  },
+  "nwsl:2022:20905": {
+    "id": "20905",
+    "seasonYear": 2022,
+    "abbr": "LOU",
+    "name": "Racing Louisville FC",
+    "color": "c5b5f2"
+  },
+  "nwsl:2024:22187": {
+    "id": "22187",
+    "seasonYear": 2024,
+    "abbr": "BAY",
+    "name": "Bay FC",
+    "color": "ff5049"
+  },
+  "nwsl:2019:15360": {
+    "id": "15360",
+    "seasonYear": 2019,
+    "abbr": "CHI",
+    "name": "Chicago Stars FC",
+    "color": "c7102e"
+  },
+  "nwsl:2021:15360": {
+    "id": "15360",
+    "seasonYear": 2021,
+    "abbr": "CHI",
+    "name": "Chicago Stars FC",
+    "color": "c7102e"
+  },
+  "nwsl:2021:18206": {
+    "id": "18206",
+    "seasonYear": 2021,
+    "abbr": "ORL",
+    "name": "Orlando Pride",
+    "color": "c5b5f2"
+  }
+}

@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 1,
+  "puzzleNumber": 5,
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-11T23:01:14Z",
+  "rounds": [
+    {
+      "n": 1,
+      "category": "wnba_ppg",
+      "question": "Who averaged more points per game?",
+      "difficulty": 0.0635,
+      "correct": "a",
+      "a": {
+        "id": "3146151",
+        "league": "wnba",
+        "name": "Ariel Atkins",
+        "position": "G",
+        "team": {
+          "id": "6",
+          "seasonYear": 2026,
+          "abbr": "LA",
+          "name": "Los Angeles Sparks",
+          "color": "552583"
+        },
+        "firstSeason": 2018,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 12.689419795221843,
+        "display": "12.7"
+      },
+      "b": {
+        "id": "4432865",
+        "league": "wnba",
+        "name": "Jacy Sheldon",
+        "position": "G",
+        "team": {
+          "id": "19",
+          "seasonYear": 2026,
+          "abbr": "CHI",
+          "name": "Chicago Sky",
+          "color": "5091cd"
+        },
+        "firstSeason": 2024,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 6.342105263157895,
+        "display": "6.3"
+      }
+    },
+    {
+      "n": 2,
+      "category": "wnba_rebounds",
+      "question": "Who has more career rebounds?",
+      "difficulty": 0.0,
+      "correct": "a",
+      "a": {
+        "id": "3142250",
+        "league": "wnba",
+        "name": "Jordin Canada",
+        "position": "G",
+        "team": {
+          "id": "20",
+          "seasonYear": 2026,
+          "abbr": "ATL",
+          "name": "Atlanta Dream",
+          "color": "e31837"
+        },
+        "firstSeason": 2018,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 733.0,
+        "display": "733"
+      },
+      "b": {
+        "id": "4066553",
+        "league": "wnba",
+        "name": "Aari McDonald",
+        "position": "G",
+        "team": {
+          "id": "8",
+          "seasonYear": 2026,
+          "abbr": "MIN",
+          "name": "Minnesota Lynx",
+          "color": "266092"
+        },
+        "firstSeason": 2021,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 279.0,
+        "display": "279"
+      }
+    },
+    {
+      "n": 3,
+      "category": "wnba_rebounds",
+      "question": "Who has more career rebounds?",
+      "difficulty": 0.2506,
+      "correct": "b",
+      "a": {
+        "id": "4398768",
+        "league": "wnba",
+        "name": "Nyara Sabally",
+        "position": "F",
+        "team": {
+          "id": "131935",
+          "seasonYear": 2026,
+          "abbr": "TOR",
+          "name": "Toronto Tempo",
+          "color": "33476D"
+        },
+        "firstSeason": 2023,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 378.0,
+        "display": "378"
+      },
+      "b": {
+        "id": "3065570",
+        "league": "wnba",
+        "name": "Kelsey Plum",
+        "position": "G",
+        "team": {
+          "id": "6",
+          "seasonYear": 2026,
+          "abbr": "LA",
+          "name": "Los Angeles Sparks",
+          "color": "552583"
+        },
+        "firstSeason": 2017,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 750.0,
+        "display": "750"
+      }
+    },
+    {
+      "n": 4,
+      "category": "born",
+      "question": "Who's older?",
+      "difficulty": 0.3706,
+      "correct": "a",
+      "a": {
+        "id": "262002",
+        "league": "nwsl",
+        "name": "Hope Breslin",
+        "position": "M",
+        "team": {
+          "id": "17346",
+          "seasonYear": 2023,
+          "abbr": "HOU",
+          "name": "Houston Dash",
+          "color": "ff6900"
+        },
+        "firstSeason": 2022,
+        "lastSeason": 2022,
+        "active": false,
+        "startKnown": true,
+        "value": 10660.0,
+        "display": "Mar 10, 1999"
+      },
+      "b": {
+        "id": "261921",
+        "league": "nwsl",
+        "name": "Maka Gomera-Stevens",
+        "position": "F",
+        "team": {
+          "id": "17346",
+          "seasonYear": 2022,
+          "abbr": "HOU",
+          "name": "Houston Dash",
+          "color": "ff6900"
+        },
+        "firstSeason": 2021,
+        "lastSeason": 2022,
+        "active": false,
+        "startKnown": true,
+        "value": 10667.0,
+        "display": "Mar 17, 1999"
+      }
+    },
+    {
+      "n": 5,
+      "category": "debut",
+      "question": "Who debuted earlier?",
+      "difficulty": 0.4177,
+      "correct": "a",
+      "a": {
+        "id": "2566186",
+        "league": "wnba",
+        "name": "Rachel Banham",
+        "position": "G",
+        "team": {
+          "id": "19",
+          "seasonYear": 2026,
+          "abbr": "CHI",
+          "name": "Chicago Sky",
+          "color": "5091cd"
+        },
+        "firstSeason": 2016,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 2016.0,
+        "display": "2016"
+      },
+      "b": {
+        "id": "325281",
+        "league": "nwsl",
+        "name": "Mia Justus",
+        "position": "G",
+        "team": {
+          "id": "19141",
+          "seasonYear": 2026,
+          "abbr": "UTA",
+          "name": "Utah Royals",
+          "color": "ae122a"
+        },
+        "firstSeason": 2025,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 2025.0,
+        "display": "2025"
+      }
+    },
+    {
+      "n": 6,
+      "category": "nwsl_saves",
+      "question": "Who has more NWSL saves since 2019?",
+      "difficulty": 0.4457,
+      "correct": "b",
+      "a": {
+        "id": "336536",
+        "league": "nwsl",
+        "name": "Anna Moorhouse",
+        "position": "G",
+        "team": {
+          "id": "18206",
+          "seasonYear": 2026,
+          "abbr": "ORL",
+          "name": "Orlando Pride",
+          "color": "c5b5f2"
+        },
+        "firstSeason": 2022,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 296.0,
+        "display": "296"
+      },
+      "b": {
+        "id": "212207",
+        "league": "nwsl",
+        "name": "Jane Campbell",
+        "position": "G",
+        "team": {
+          "id": "17346",
+          "seasonYear": 2026,
+          "abbr": "HOU",
+          "name": "Houston Dash",
+          "color": "ff6900"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": false,
+        "value": 432.0,
+        "display": "432"
+      }
+    },
+    {
+      "n": 7,
+      "category": "born",
+      "question": "Who's older?",
+      "difficulty": 0.3056,
+      "correct": "b",
+      "a": {
+        "id": "278948",
+        "league": "nwsl",
+        "name": "Olivia Wingate",
+        "position": "F",
+        "team": {
+          "id": "15364",
+          "seasonYear": 2026,
+          "abbr": "GFC",
+          "name": "Gotham FC",
+          "color": "a9f1fd"
+        },
+        "firstSeason": 2023,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 10976.0,
+        "display": "Jan 20, 2000"
+      },
+      "b": {
+        "id": "4683006",
+        "league": "wnba",
+        "name": "Leonie Fiebich",
+        "position": "F",
+        "team": {
+          "id": "9",
+          "seasonYear": 2026,
+          "abbr": "NY",
+          "name": "New York Liberty",
+          "color": "86cebc"
+        },
+        "firstSeason": 2024,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 10966.0,
+        "display": "Jan 10, 2000"
+      }
+    },
+    {
+      "n": 8,
+      "category": "wnba_rebounds",
+      "question": "Who has more career rebounds?",
+      "difficulty": 0.587,
+      "correct": "a",
+      "a": {
+        "id": "4398935",
+        "league": "wnba",
+        "name": "Veronica Burton",
+        "position": "G",
+        "team": {
+          "id": "129689",
+          "seasonYear": 2026,
+          "abbr": "GS",
+          "name": "Golden State Valkyries",
+          "color": "b38fcf"
+        },
+        "firstSeason": 2022,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 519.0,
+        "display": "519"
+      },
+      "b": {
+        "id": "4336633",
+        "league": "wnba",
+        "name": "Li Yueru",
+        "position": "C",
+        "team": {
+          "id": "3",
+          "seasonYear": 2026,
+          "abbr": "DAL",
+          "name": "Dallas Wings",
+          "color": "002b5c"
+        },
+        "firstSeason": 2022,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 398.0,
+        "display": "398"
+      }
+    },
+    {
+      "n": 9,
+      "category": "nwsl_minutes",
+      "question": "Who has played more NWSL minutes since 2019?",
+      "difficulty": 0.4903,
+      "correct": "b",
+      "a": {
+        "id": "208915",
+        "league": "nwsl",
+        "name": "Christen Westphal",
+        "position": "D",
+        "team": {
+          "id": "17346",
+          "seasonYear": 2026,
+          "abbr": "HOU",
+          "name": "Houston Dash",
+          "color": "ff6900"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2025,
+        "active": false,
+        "startKnown": false,
+        "value": 5759.0,
+        "display": "5,759"
+      },
+      "b": {
+        "id": "292603",
+        "league": "nwsl",
+        "name": "Hal Hershfelt",
+        "position": "M",
+        "team": {
+          "id": "15365",
+          "seasonYear": 2026,
+          "abbr": "WAS",
+          "name": "Washington Spirit",
+          "color": "000000"
+        },
+        "firstSeason": 2024,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 5761.0,
+        "display": "5,761"
+      }
+    },
+    {
+      "n": 10,
+      "category": "wnba_rebounds",
+      "question": "Who has more career rebounds?",
+      "difficulty": 0.7394,
+      "correct": "a",
+      "a": {
+        "id": "2491214",
+        "league": "wnba",
+        "name": "Erica Wheeler",
+        "position": "G",
+        "team": {
+          "id": "6",
+          "seasonYear": 2026,
+          "abbr": "LA",
+          "name": "Los Angeles Sparks",
+          "color": "552583"
+        },
+        "firstSeason": 2015,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 934.0,
+        "display": "934"
+      },
+      "b": {
+        "id": "887",
+        "league": "wnba",
+        "name": "Sami Whitcomb",
+        "position": "G",
+        "team": {
+          "id": "11",
+          "seasonYear": 2026,
+          "abbr": "PHX",
+          "name": "Phoenix Mercury",
+          "color": "3c286e"
+        },
+        "firstSeason": 2017,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 762.0,
+        "display": "762"
+      }
+    },
+    {
+      "n": 11,
+      "category": "wnba_minutes",
+      "question": "Who has played more career minutes?",
+      "difficulty": 0.7983,
+      "correct": "b",
+      "a": {
+        "id": "4065870",
+        "league": "wnba",
+        "name": "Jackie Young",
+        "position": "G",
+        "team": {
+          "id": "17",
+          "seasonYear": 2026,
+          "abbr": "LV",
+          "name": "Las Vegas Aces",
+          "color": "a7a8aa"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 8672.0,
+        "display": "8,672"
+      },
+      "b": {
+        "id": "2529130",
+        "league": "wnba",
+        "name": "Natasha Howard",
+        "position": "F",
+        "team": {
+          "id": "8",
+          "seasonYear": 2026,
+          "abbr": "MIN",
+          "name": "Minnesota Lynx",
+          "color": "266092"
+        },
+        "firstSeason": 2014,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 10037.0,
+        "display": "10,037"
+      }
+    },
+    {
+      "n": 12,
+      "category": "wnba_rebounds",
+      "question": "Who has more career rebounds?",
+      "difficulty": 0.9317,
+      "correct": "a",
+      "a": {
+        "id": "3906972",
+        "league": "wnba",
+        "name": "Bridget Carleton",
+        "position": "F",
+        "team": {
+          "id": "132052",
+          "seasonYear": 2026,
+          "abbr": "POR",
+          "name": "Portland Fire",
+          "color": "cee5eb"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 805.0,
+        "display": "805"
+      },
+      "b": {
+        "id": "3056672",
+        "league": "wnba",
+        "name": "Mercedes Russell",
+        "position": "C",
+        "team": {
+          "id": "5",
+          "seasonYear": 2026,
+          "abbr": "IND",
+          "name": "Indiana Fever",
+          "color": "002d62"
+        },
+        "firstSeason": 2018,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 794.0,
+        "display": "794"
+      }
+    },
+    {
+      "n": 13,
+      "category": "wnba_ppg",
+      "question": "Who averaged more points per game?",
+      "difficulty": 0.6411,
+      "correct": "b",
+      "a": {
+        "id": "3904576",
+        "league": "wnba",
+        "name": "Marina Mabrey",
+        "position": "G",
+        "team": {
+          "id": "131935",
+          "seasonYear": 2026,
+          "abbr": "TOR",
+          "name": "Toronto Tempo",
+          "color": "33476D"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 13.540229885057471,
+        "display": "13.5"
+      },
+      "b": {
+        "id": "1068",
+        "league": "wnba",
+        "name": "Nneka Ogwumike",
+        "position": "F",
+        "team": {
+          "id": "6",
+          "seasonYear": 2026,
+          "abbr": "LA",
+          "name": "Los Angeles Sparks",
+          "color": "552583"
+        },
+        "firstSeason": 2012,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 16.799582463465555,
+        "display": "16.8"
+      }
+    },
+    {
+      "n": 14,
+      "category": "wnba_minutes",
+      "question": "Who has played more career minutes?",
+      "difficulty": 1.0,
+      "correct": "a",
+      "a": {
+        "id": "2987869",
+        "league": "wnba",
+        "name": "Jewell Loyd",
+        "position": "G",
+        "team": {
+          "id": "17",
+          "seasonYear": 2026,
+          "abbr": "LV",
+          "name": "Las Vegas Aces",
+          "color": "a7a8aa"
+        },
+        "firstSeason": 2015,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 12301.0,
+        "display": "12,301"
+      },
+      "b": {
+        "id": "2998928",
+        "league": "wnba",
+        "name": "Breanna Stewart",
+        "position": "F",
+        "team": {
+          "id": "9",
+          "seasonYear": 2026,
+          "abbr": "NY",
+          "name": "New York Liberty",
+          "color": "86cebc"
+        },
+        "firstSeason": 2016,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 10872.0,
+        "display": "10,872"
+      }
+    },
+    {
+      "n": 15,
+      "category": "wnba_points",
+      "question": "Who scored more career points?",
+      "difficulty": 1.0,
+      "correct": "a",
+      "a": {
+        "id": "4257500",
+        "league": "wnba",
+        "name": "Cecilia Zandalasini",
+        "position": "F",
+        "team": {
+          "id": "129689",
+          "seasonYear": 2026,
+          "abbr": "GS",
+          "name": "Golden State Valkyries",
+          "color": "b38fcf"
+        },
+        "firstSeason": 2017,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 868.0,
+        "display": "868"
+      },
+      "b": {
+        "id": "2569044",
+        "league": "wnba",
+        "name": "Temi Fagbenle",
+        "position": "C",
+        "team": {
+          "id": "131935",
+          "seasonYear": 2026,
+          "abbr": "TOR",
+          "name": "Toronto Tempo",
+          "color": "33476D"
+        },
+        "firstSeason": 2017,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 792.0,
+        "display": "792"
+      }
+    }
+  ]
+}
