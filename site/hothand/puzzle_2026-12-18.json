@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 1,
+  "puzzleNumber": 7,
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-13T03:00:14Z",
+  "rounds": [
+    {
+      "n": 1,
+      "category": "born",
+      "question": "Who's older?",
+      "difficulty": 0.0034,
+      "correct": "b",
+      "a": {
+        "id": "209067",
+        "league": "nwsl",
+        "name": "Simone Charley",
+        "position": "F",
+        "team": {
+          "id": "15360",
+          "seasonYear": 2026,
+          "abbr": "CHI",
+          "name": "Chicago Stars FC",
+          "color": "c7102e"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": false,
+        "value": 9165.0,
+        "display": "Feb 4, 1995"
+      },
+      "b": {
+        "id": "219859",
+        "league": "nwsl",
+        "name": "Wang Shuang",
+        "position": "M",
+        "team": {
+          "id": "20905",
+          "seasonYear": 2023,
+          "abbr": "LOU",
+          "name": "Racing Louisville FC",
+          "color": "c5b5f2"
+        },
+        "firstSeason": 2022,
+        "lastSeason": 2023,
+        "active": false,
+        "startKnown": true,
+        "value": 9153.0,
+        "display": "Jan 23, 1995"
+      }
+    },
+    {
+      "n": 2,
+      "category": "wnba_points",
+      "question": "Who scored more career points?",
+      "difficulty": 0.2521,
+      "correct": "a",
+      "a": {
+        "id": "4433402",
+        "league": "wnba",
+        "name": "Angel Reese",
+        "position": "F",
+        "team": {
+          "id": "20",
+          "seasonYear": 2026,
+          "abbr": "ATL",
+          "name": "Atlanta Dream",
+          "color": "e31837"
+        },
+        "firstSeason": 2024,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 1607.0,
+        "display": "1,607"
+      },
+      "b": {
+        "id": "3056730",
+        "league": "wnba",
+        "name": "Karlie Samuelson",
+        "position": "G",
+        "team": {
+          "id": "132052",
+          "seasonYear": 2026,
+          "abbr": "POR",
+          "name": "Portland Fire",
+          "color": "cee5eb"
+        },
+        "firstSeason": 2018,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 791.0,
+        "display": "791"
+      }
+    },
+    {
+      "n": 3,
+      "category": "nwsl_minutes",
+      "question": "Who has played more NWSL minutes since 2019?",
+      "difficulty": 0.0572,
+      "correct": "a",
+      "a": {
+        "id": "327195",
+        "league": "nwsl",
+        "name": "Ally Sentnor",
+        "position": "F",
+        "team": {
+          "id": "20907",
+          "seasonYear": 2026,
+          "abbr": "KC",
+          "name": "Kansas City Current",
+          "color": "cf3339"
+        },
+        "firstSeason": 2024,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 5285.0,
+        "display": "5,285"
+      },
+      "b": {
+        "id": "249628",
+        "league": "nwsl",
+        "name": "Kristen Edmonds",
+        "position": "D",
+        "team": {
+          "id": "15364",
+          "seasonYear": 2024,
+          "abbr": "GFC",
+          "name": "Gotham FC",
+          "color": "a9f1fd"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2023,
+        "active": false,
+        "startKnown": false,
+        "value": 5283.0,
+        "display": "5,283"
+      }
+    },
+    {
+      "n": 4,
+      "category": "wnba_ppg",
+      "question": "Who averaged more points per game?",
+      "difficulty": 0.2221,
+      "correct": "a",
+      "a": {
+        "id": "3906753",
+        "league": "wnba",
+        "name": "Natisha Hiedeman",
+        "position": "G",
+        "team": {
+          "id": "14",
+          "seasonYear": 2026,
+          "abbr": "SEA",
+          "name": "Seattle Storm",
+          "color": "2c5235"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 8.379562043795621,
+        "display": "8.4"
+      },
+      "b": {
+        "id": "2284331",
+        "league": "wnba",
+        "name": "Emma Cannon",
+        "position": "F",
+        "team": {
+          "id": "6",
+          "seasonYear": 2026,
+          "abbr": "LA",
+          "name": "Los Angeles Sparks",
+          "color": "552583"
+        },
+        "firstSeason": 2017,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 5.006535947712418,
+        "display": "5.0"
+      }
+    },
+    {
+      "n": 5,
+      "category": "debut",
+      "question": "Who debuted earlier?",
+      "difficulty": 0.1093,
+      "correct": "b",
+      "a": {
+        "id": "294259",
+        "league": "nwsl",
+        "name": "Katie Zelem",
+        "position": "M",
+        "team": {
+          "id": "21422",
+          "seasonYear": 2025,
+          "abbr": "LA",
+          "name": "Angel City FC",
+          "color": "202121"
+        },
+        "firstSeason": 2024,
+        "lastSeason": 2024,
+        "active": false,
+        "startKnown": true,
+        "value": 2024.0,
+        "display": "2024"
+      },
+      "b": {
+        "id": "1054",
+        "league": "wnba",
+        "name": "Tiffany Hayes",
+        "position": "G",
+        "team": {
+          "id": "129689",
+          "seasonYear": 2026,
+          "abbr": "GS",
+          "name": "Golden State Valkyries",
+          "color": "b38fcf"
+        },
+        "firstSeason": 2012,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 2012.0,
+        "display": "2012"
+      }
+    },
+    {
+      "n": 6,
+      "category": "nwsl_saves",
+      "question": "Who has more NWSL saves since 2019?",
+      "difficulty": 0.2768,
+      "correct": "a",
+      "a": {
+        "id": "250051",
+        "league": "nwsl",
+        "name": "Katie Atkinson",
+        "position": "G",
+        "team": {
+          "id": "15360",
+          "seasonYear": 2026,
+          "abbr": "CHI",
+          "name": "Chicago Stars FC",
+          "color": "c7102e"
+        },
+        "firstSeason": 2021,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 346.0,
+        "display": "346"
+      },
+      "b": {
+        "id": "277796",
+        "league": "nwsl",
+        "name": "Jordan Silkowitz",
+        "position": "G",
+        "team": {
+          "id": "22187",
+          "seasonYear": 2026,
+          "abbr": "BAY",
+          "name": "Bay FC",
+          "color": "ff5049"
+        },
+        "firstSeason": 2025,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 192.0,
+        "display": "192"
+      }
+    },
+    {
+      "n": 7,
+      "category": "height",
+      "question": "Who's taller?",
+      "difficulty": 0.271,
+      "correct": "b",
+      "a": {
+        "id": "225706",
+        "league": "nwsl",
+        "name": "Carly Wickenheiser",
+        "position": "M",
+        "team": {
+          "id": "15366",
+          "seasonYear": 2026,
+          "abbr": "NC",
+          "name": "North Carolina Courage",
+          "color": "ab0033"
+        },
+        "firstSeason": 2026,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 167.64000000000001,
+        "display": "5' 6\" (168 cm)"
+      },
+      "b": {
+        "id": "4065780",
+        "league": "wnba",
+        "name": "Kaila Charles",
+        "position": "G",
+        "team": {
+          "id": "129689",
+          "seasonYear": 2026,
+          "abbr": "GS",
+          "name": "Golden State Valkyries",
+          "color": "b38fcf"
+        },
+        "firstSeason": 2020,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 185.42000000000002,
+        "display": "6' 1\" (185 cm)"
+      }
+    },
+    {
+      "n": 8,
+      "category": "wnba_points",
+      "question": "Who scored more career points?",
+      "difficulty": 0.2621,
+      "correct": "b",
+      "a": {
+        "id": "4790266",
+        "league": "wnba",
+        "name": "Awak Kuier",
+        "position": "F",
+        "team": {
+          "id": "3",
+          "seasonYear": 2026,
+          "abbr": "DAL",
+          "name": "Dallas Wings",
+          "color": "002b5c"
+        },
+        "firstSeason": 2021,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 483.0,
+        "display": "483"
+      },
+      "b": {
+        "id": "4399415",
+        "league": "wnba",
+        "name": "Maddy Siegrist",
+        "position": "F",
+        "team": {
+          "id": "3",
+          "seasonYear": 2026,
+          "abbr": "DAL",
+          "name": "Dallas Wings",
+          "color": "002b5c"
+        },
+        "firstSeason": 2023,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 999.0,
+        "display": "999"
+      }
+    },
+    {
+      "n": 9,
+      "category": "born",
+      "question": "Who's older?",
+      "difficulty": 0.3357,
+      "correct": "b",
+      "a": {
+        "id": "5108587",
+        "league": "wnba",
+        "name": "Madina Okot",
+        "position": "C",
+        "team": {
+          "id": "20",
+          "seasonYear": 2026,
+          "abbr": "ATL",
+          "name": "Atlanta Dream",
+          "color": "e31837"
+        },
+        "firstSeason": 2026,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 12653.0,
+        "display": "Aug 23, 2004"
+      },
+      "b": {
+        "id": "399641",
+        "league": "nwsl",
+        "name": "Manaka Hayashi",
+        "position": "M",
+        "team": {
+          "id": "15360",
+          "seasonYear": 2026,
+          "abbr": "CHI",
+          "name": "Chicago Stars FC",
+          "color": "c7102e"
+        },
+        "firstSeason": 2025,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 12646.0,
+        "display": "Aug 16, 2004"
+      }
+    },
+    {
+      "n": 10,
+      "category": "wnba_minutes",
+      "question": "Who has played more career minutes?",
+      "difficulty": 0.5284,
+      "correct": "b",
+      "a": {
+        "id": "2988756",
+        "league": "wnba",
+        "name": "Brittney Sykes",
+        "position": "G",
+        "team": {
+          "id": "131935",
+          "seasonYear": 2026,
+          "abbr": "TOR",
+          "name": "Toronto Tempo",
+          "color": "33476D"
+        },
+        "firstSeason": 2017,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 8079.0,
+        "display": "8,079"
+      },
+      "b": {
+        "id": "2529122",
+        "league": "wnba",
+        "name": "Chelsea Gray",
+        "position": "G",
+        "team": {
+          "id": "17",
+          "seasonYear": 2026,
+          "abbr": "LV",
+          "name": "Las Vegas Aces",
+          "color": "a7a8aa"
+        },
+        "firstSeason": 2015,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 11830.0,
+        "display": "11,830"
+      }
+    },
+    {
+      "n": 11,
+      "category": "wnba_ppg",
+      "question": "Who averaged more points per game?",
+      "difficulty": 0.7489,
+      "correct": "a",
+      "a": {
+        "id": "4281929",
+        "league": "wnba",
+        "name": "Satou Sabally",
+        "position": "F",
+        "team": {
+          "id": "9",
+          "seasonYear": 2026,
+          "abbr": "NY",
+          "name": "New York Liberty",
+          "color": "86cebc"
+        },
+        "firstSeason": 2020,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 15.409395973154362,
+        "display": "15.4"
+      },
+      "b": {
+        "id": "2998938",
+        "league": "wnba",
+        "name": "Kahleah Copper",
+        "position": "G",
+        "team": {
+          "id": "11",
+          "seasonYear": 2026,
+          "abbr": "PHX",
+          "name": "Phoenix Mercury",
+          "color": "3c286e"
+        },
+        "firstSeason": 2016,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 13.766016713091922,
+        "display": "13.8"
+      }
+    },
+    {
+      "n": 12,
+      "category": "wnba_minutes",
+      "question": "Who has played more career minutes?",
+      "difficulty": 0.5833,
+      "correct": "a",
+      "a": {
+        "id": "4066533",
+        "league": "wnba",
+        "name": "Sabrina Ionescu",
+        "position": "G",
+        "team": {
+          "id": "9",
+          "seasonYear": 2026,
+          "abbr": "NY",
+          "name": "New York Liberty",
+          "color": "86cebc"
+        },
+        "firstSeason": 2020,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 6615.0,
+        "display": "6,615"
+      },
+      "b": {
+        "id": "4398776",
+        "league": "wnba",
+        "name": "NaLyssa Smith",
+        "position": "F",
+        "team": {
+          "id": "17",
+          "seasonYear": 2026,
+          "abbr": "LV",
+          "name": "Las Vegas Aces",
+          "color": "a7a8aa"
+        },
+        "firstSeason": 2022,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 4739.0,
+        "display": "4,739"
+      }
+    },
+    {
+      "n": 13,
+      "category": "nwsl_minutes",
+      "question": "Who has played more NWSL minutes since 2019?",
+      "difficulty": 0.6912,
+      "correct": "b",
+      "a": {
+        "id": "239984",
+        "league": "nwsl",
+        "name": "Debinha",
+        "position": "M",
+        "team": {
+          "id": "20907",
+          "seasonYear": 2026,
+          "abbr": "KC",
+          "name": "Kansas City Current",
+          "color": "cf3339"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": false,
+        "value": 10578.0,
+        "display": "10,578"
+      },
+      "b": {
+        "id": "290275",
+        "league": "nwsl",
+        "name": "Ryan Williams",
+        "position": "D",
+        "team": {
+          "id": "15366",
+          "seasonYear": 2026,
+          "abbr": "NC",
+          "name": "North Carolina Courage",
+          "color": "ab0033"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": false,
+        "value": 10580.0,
+        "display": "10,580"
+      }
+    },
+    {
+      "n": 14,
+      "category": "nwsl_minutes",
+      "question": "Who has played more NWSL minutes since 2019?",
+      "difficulty": 0.6812,
+      "correct": "a",
+      "a": {
+        "id": "245173",
+        "league": "nwsl",
+        "name": "Katie Johnson",
+        "position": "D",
+        "team": {
+          "id": "21422",
+          "seasonYear": 2024,
+          "abbr": "LA",
+          "name": "Angel City FC",
+          "color": "202121"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2024,
+        "active": false,
+        "startKnown": false,
+        "value": 3319.0,
+        "display": "3,319"
+      },
+      "b": {
+        "id": "261773",
+        "league": "nwsl",
+        "name": "Alyssa Malonson",
+        "position": "D",
+        "team": {
+          "id": "22187",
+          "seasonYear": 2025,
+          "abbr": "BAY",
+          "name": "Bay FC",
+          "color": "ff5049"
+        },
+        "firstSeason": 2023,
+        "lastSeason": 2025,
+        "active": false,
+        "startKnown": true,
+        "value": 3318.0,
+        "display": "3,318"
+      }
+    },
+    {
+      "n": 15,
+      "category": "wnba_minutes",
+      "question": "Who has played more career minutes?",
+      "difficulty": 0.8145,
+      "correct": "b",
+      "a": {
+        "id": "2529622",
+        "league": "wnba",
+        "name": "Kayla Thornton",
+        "position": "F",
+        "team": {
+          "id": "129689",
+          "seasonYear": 2026,
+          "abbr": "GS",
+          "name": "Golden State Valkyries",
+          "color": "b38fcf"
+        },
+        "firstSeason": 2015,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 8166.0,
+        "display": "8,166"
+      },
+      "b": {
+        "id": "3149391",
+        "league": "wnba",
+        "name": "A'ja Wilson",
+        "position": "C",
+        "team": {
+          "id": "17",
+          "seasonYear": 2026,
+          "abbr": "LV",
+          "name": "Las Vegas Aces",
+          "color": "a7a8aa"
+        },
+        "firstSeason": 2018,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 9642.0,
+        "display": "9,642"
+      }
+    }
+  ]
+}
