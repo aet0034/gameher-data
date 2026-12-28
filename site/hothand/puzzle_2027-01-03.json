@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 1,
+  "puzzleNumber": 23,
+  "date": "2027-01-03",
+  "generatedAt": "2026-12-28T21:33:58Z",
+  "rounds": [
+    {
+      "n": 1,
+      "category": "nwsl_goals",
+      "question": "Who has more NWSL goals since 2019?",
+      "difficulty": 0.2422,
+      "correct": "b",
+      "a": {
+        "id": "243017",
+        "league": "nwsl",
+        "name": "Hailie Mace",
+        "position": "M",
+        "team": {
+          "id": "18206",
+          "seasonYear": 2026,
+          "abbr": "ORL",
+          "name": "Orlando Pride",
+          "color": "c5b5f2"
+        },
+        "firstSeason": 2021,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 7.0,
+        "display": "7"
+      },
+      "b": {
+        "id": "277805",
+        "league": "nwsl",
+        "name": "Kayla Fischer",
+        "position": "M",
+        "team": {
+          "id": "20905",
+          "seasonYear": 2026,
+          "abbr": "LOU",
+          "name": "Racing Louisville FC",
+          "color": "c5b5f2"
+        },
+        "firstSeason": 2023,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 12.0,
+        "display": "12"
+      }
+    },
+    {
+      "n": 2,
+      "category": "wnba_rebounds",
+      "question": "Who has more career rebounds?",
+      "difficulty": 0.0704,
+      "correct": "b",
+      "a": {
+        "id": "3906949",
+        "league": "wnba",
+        "name": "Jessica Shepard",
+        "position": "F",
+        "team": {
+          "id": "3",
+          "seasonYear": 2026,
+          "abbr": "DAL",
+          "name": "Dallas Wings",
+          "color": "002b5c"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 1280.0,
+        "display": "1,280"
+      },
+      "b": {
+        "id": "3149391",
+        "league": "wnba",
+        "name": "A'ja Wilson",
+        "position": "C",
+        "team": {
+          "id": "17",
+          "seasonYear": 2026,
+          "abbr": "LV",
+          "name": "Las Vegas Aces",
+          "color": "a7a8aa"
+        },
+        "firstSeason": 2018,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 2878.0,
+        "display": "2,878"
+      }
+    },
+    {
+      "n": 3,
+      "category": "wnba_points",
+      "question": "Who scored more career points?",
+      "difficulty": 0.2218,
+      "correct": "b",
+      "a": {
+        "id": "3906753",
+        "league": "wnba",
+        "name": "Natisha Hiedeman",
+        "position": "G",
+        "team": {
+          "id": "14",
+          "seasonYear": 2026,
+          "abbr": "SEA",
+          "name": "Seattle Storm",
+          "color": "2c5235"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 2296.0,
+        "display": "2,296"
+      },
+      "b": {
+        "id": "2998938",
+        "league": "wnba",
+        "name": "Kahleah Copper",
+        "position": "G",
+        "team": {
+          "id": "11",
+          "seasonYear": 2026,
+          "abbr": "PHX",
+          "name": "Phoenix Mercury",
+          "color": "3c286e"
+        },
+        "firstSeason": 2016,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 4942.0,
+        "display": "4,942"
+      }
+    },
+    {
+      "n": 4,
+      "category": "nwsl_assists",
+      "question": "Who has more NWSL assists since 2019?",
+      "difficulty": 0.4059,
+      "correct": "a",
+      "a": {
+        "id": "307766",
+        "league": "nwsl",
+        "name": "Avery Patterson",
+        "position": "D",
+        "team": {
+          "id": "17346",
+          "seasonYear": 2026,
+          "abbr": "HOU",
+          "name": "Houston Dash",
+          "color": "ff6900"
+        },
+        "firstSeason": 2024,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 7.0,
+        "display": "7"
+      },
+      "b": {
+        "id": "264724",
+        "league": "nwsl",
+        "name": "Perle Morroni",
+        "position": "D",
+        "team": {
+          "id": "21423",
+          "seasonYear": 2026,
+          "abbr": "SD",
+          "name": "San Diego Wave FC",
+          "color": "032e62"
+        },
+        "firstSeason": 2024,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 4.0,
+        "display": "4"
+      }
+    },
+    {
+      "n": 5,
+      "category": "nwsl_minutes",
+      "question": "Who has played more NWSL minutes since 2019?",
+      "difficulty": 0.2196,
+      "correct": "a",
+      "a": {
+        "id": "219119",
+        "league": "nwsl",
+        "name": "Kenza Dali",
+        "position": "M",
+        "team": {
+          "id": "21423",
+          "seasonYear": 2026,
+          "abbr": "SD",
+          "name": "San Diego Wave FC",
+          "color": "032e62"
+        },
+        "firstSeason": 2025,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 4446.0,
+        "display": "4,446"
+      },
+      "b": {
+        "id": "351697",
+        "league": "nwsl",
+        "name": "Jordyn Bugg",
+        "position": "D",
+        "team": {
+          "id": "15363",
+          "seasonYear": 2026,
+          "abbr": "SEA",
+          "name": "Seattle Reign FC",
+          "color": "292431"
+        },
+        "firstSeason": 2024,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 4445.0,
+        "display": "4,445"
+      }
+    },
+    {
+      "n": 6,
+      "category": "born",
+      "question": "Who's older?",
+      "difficulty": 0.3131,
+      "correct": "a",
+      "a": {
+        "id": "278948",
+        "league": "nwsl",
+        "name": "Olivia Wingate",
+        "position": "F",
+        "team": {
+          "id": "15364",
+          "seasonYear": 2026,
+          "abbr": "GFC",
+          "name": "Gotham FC",
+          "color": "a9f1fd"
+        },
+        "firstSeason": 2023,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 10976.0,
+        "display": "Jan 20, 2000"
+      },
+      "b": {
+        "id": "274482",
+        "league": "nwsl",
+        "name": "Emma Regan",
+        "position": "M",
+        "team": {
+          "id": "131563",
+          "seasonYear": 2026,
+          "abbr": "DEN",
+          "name": "Denver Summit FC",
+          "color": "20604E"
+        },
+        "firstSeason": 2026,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 10984.0,
+        "display": "Jan 28, 2000"
+      }
+    },
+    {
+      "n": 7,
+      "category": "nwsl_saves",
+      "question": "Who has more NWSL saves since 2019?",
+      "difficulty": 0.3905,
+      "correct": "a",
+      "a": {
+        "id": "336536",
+        "league": "nwsl",
+        "name": "Anna Moorhouse",
+        "position": "G",
+        "team": {
+          "id": "18206",
+          "seasonYear": 2026,
+          "abbr": "ORL",
+          "name": "Orlando Pride",
+          "color": "c5b5f2"
+        },
+        "firstSeason": 2022,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 296.0,
+        "display": "296"
+      },
+      "b": {
+        "id": "211130",
+        "league": "nwsl",
+        "name": "Abby Smith",
+        "position": "G",
+        "team": {
+          "id": "131563",
+          "seasonYear": 2026,
+          "abbr": "DEN",
+          "name": "Denver Summit FC",
+          "color": "20604E"
+        },
+        "firstSeason": 2021,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 175.0,
+        "display": "175"
+      }
+    },
+    {
+      "n": 8,
+      "category": "wnba_assists",
+      "question": "Who has more career assists?",
+      "difficulty": 0.3779,
+      "correct": "a",
+      "a": {
+        "id": "2529047",
+        "league": "wnba",
+        "name": "Odyssey Sims",
+        "position": "G",
+        "team": {
+          "id": "3",
+          "seasonYear": 2026,
+          "abbr": "DAL",
+          "name": "Dallas Wings",
+          "color": "002b5c"
+        },
+        "firstSeason": 2014,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 1271.0,
+        "display": "1,271"
+      },
+      "b": {
+        "id": "2988756",
+        "league": "wnba",
+        "name": "Brittney Sykes",
+        "position": "G",
+        "team": {
+          "id": "131935",
+          "seasonYear": 2026,
+          "abbr": "TOR",
+          "name": "Toronto Tempo",
+          "color": "33476D"
+        },
+        "firstSeason": 2017,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 871.0,
+        "display": "871"
+      }
+    },
+    {
+      "n": 9,
+      "category": "nwsl_assists",
+      "question": "Who has more NWSL assists since 2019?",
+      "difficulty": 0.7506,
+      "correct": "a",
+      "a": {
+        "id": "308484",
+        "league": "nwsl",
+        "name": "B\u00e1rbara Olivieri",
+        "position": "M",
+        "team": {
+          "id": "131562",
+          "seasonYear": 2026,
+          "abbr": "BOS",
+          "name": "Boston Legacy FC",
+          "color": "00FF00"
+        },
+        "firstSeason": 2023,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 6.0,
+        "display": "6"
+      },
+      "b": {
+        "id": "261773",
+        "league": "nwsl",
+        "name": "Alyssa Malonson",
+        "position": "D",
+        "team": {
+          "id": "22187",
+          "seasonYear": 2025,
+          "abbr": "BAY",
+          "name": "Bay FC",
+          "color": "ff5049"
+        },
+        "firstSeason": 2023,
+        "lastSeason": 2025,
+        "active": false,
+        "startKnown": true,
+        "value": 5.0,
+        "display": "5"
+      }
+    },
+    {
+      "n": 10,
+      "category": "wnba_rebounds",
+      "question": "Who has more career rebounds?",
+      "difficulty": 0.7669,
+      "correct": "b",
+      "a": {
+        "id": "4398776",
+        "league": "wnba",
+        "name": "NaLyssa Smith",
+        "position": "F",
+        "team": {
+          "id": "17",
+          "seasonYear": 2026,
+          "abbr": "LV",
+          "name": "Las Vegas Aces",
+          "color": "a7a8aa"
+        },
+        "firstSeason": 2022,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 1298.0,
+        "display": "1,298"
+      },
+      "b": {
+        "id": "2529622",
+        "league": "wnba",
+        "name": "Kayla Thornton",
+        "position": "F",
+        "team": {
+          "id": "129689",
+          "seasonYear": 2026,
+          "abbr": "GS",
+          "name": "Golden State Valkyries",
+          "color": "b38fcf"
+        },
+        "firstSeason": 2015,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 1506.0,
+        "display": "1,506"
+      }
+    },
+    {
+      "n": 11,
+      "category": "nwsl_minutes",
+      "question": "Who has played more NWSL minutes since 2019?",
+      "difficulty": 0.9462,
+      "correct": "b",
+      "a": {
+        "id": "213918",
+        "league": "nwsl",
+        "name": "Janine Sonis",
+        "position": "F",
+        "team": {
+          "id": "131563",
+          "seasonYear": 2026,
+          "abbr": "DEN",
+          "name": "Denver Summit FC",
+          "color": "20604E"
+        },
+        "firstSeason": 2022,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 6926.0,
+        "display": "6,926"
+      },
+      "b": {
+        "id": "249629",
+        "league": "nwsl",
+        "name": "Adrianna Franch",
+        "position": "G",
+        "team": {
+          "id": "20907",
+          "seasonYear": 2024,
+          "abbr": "KC",
+          "name": "Kansas City Current",
+          "color": "cf3339"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2024,
+        "active": false,
+        "startKnown": false,
+        "value": 6930.0,
+        "display": "6,930"
+      }
+    },
+    {
+      "n": 12,
+      "category": "height",
+      "question": "Who's taller?",
+      "difficulty": 1.0,
+      "correct": "a",
+      "a": {
+        "id": "4433797",
+        "league": "wnba",
+        "name": "Raven Johnson",
+        "position": "G",
+        "team": {
+          "id": "5",
+          "seasonYear": 2026,
+          "abbr": "IND",
+          "name": "Indiana Fever",
+          "color": "002d62"
+        },
+        "firstSeason": 2026,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 172.72,
+        "display": "5' 8\" (173 cm)"
+      },
+      "b": {
+        "id": "294243",
+        "league": "nwsl",
+        "name": "Rebecca Holloway",
+        "position": "D",
+        "team": {
+          "id": "20905",
+          "seasonYear": 2023,
+          "abbr": "LOU",
+          "name": "Racing Louisville FC",
+          "color": "c5b5f2"
+        },
+        "firstSeason": 2022,
+        "lastSeason": 2023,
+        "active": false,
+        "startKnown": true,
+        "value": 167.64000000000001,
+        "display": "5' 6\" (168 cm)"
+      }
+    },
+    {
+      "n": 13,
+      "category": "nwsl_assists",
+      "question": "Who has more NWSL assists since 2019?",
+      "difficulty": 0.6488,
+      "correct": "a",
+      "a": {
+        "id": "211968",
+        "league": "nwsl",
+        "name": "Lynn Biyendolo",
+        "position": "F",
+        "team": {
+          "id": "15363",
+          "seasonYear": 2025,
+          "abbr": "SEA",
+          "name": "Seattle Reign FC",
+          "color": "292431"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2025,
+        "active": false,
+        "startKnown": false,
+        "value": 5.0,
+        "display": "5"
+      },
+      "b": {
+        "id": "227388",
+        "league": "nwsl",
+        "name": "Crystal Dunn",
+        "position": "M",
+        "team": {
+          "id": "15364",
+          "seasonYear": 2024,
+          "abbr": "GFC",
+          "name": "Gotham FC",
+          "color": "a9f1fd"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2024,
+        "active": false,
+        "startKnown": false,
+        "value": 4.0,
+        "display": "4"
+      }
+    },
+    {
+      "n": 14,
+      "category": "wnba_points",
+      "question": "Who scored more career points?",
+      "difficulty": 0.769,
+      "correct": "a",
+      "a": {
+        "id": "4065760",
+        "league": "wnba",
+        "name": "Tyasha Harris",
+        "position": "G",
+        "team": {
+          "id": "5",
+          "seasonYear": 2026,
+          "abbr": "IND",
+          "name": "Indiana Fever",
+          "color": "002d62"
+        },
+        "firstSeason": 2020,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 1278.0,
+        "display": "1,278"
+      },
+      "b": {
+        "id": "4399415",
+        "league": "wnba",
+        "name": "Maddy Siegrist",
+        "position": "F",
+        "team": {
+          "id": "3",
+          "seasonYear": 2026,
+          "abbr": "DAL",
+          "name": "Dallas Wings",
+          "color": "002b5c"
+        },
+        "firstSeason": 2023,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 999.0,
+        "display": "999"
+      }
+    },
+    {
+      "n": 15,
+      "category": "nwsl_minutes",
+      "question": "Who has played more NWSL minutes since 2019?",
+      "difficulty": 0.8314,
+      "correct": "a",
+      "a": {
+        "id": "263673",
+        "league": "nwsl",
+        "name": "Olivia Van der Jagt",
+        "position": "M",
+        "team": {
+          "id": "15363",
+          "seasonYear": 2025,
+          "abbr": "SEA",
+          "name": "Seattle Reign FC",
+          "color": "292431"
+        },
+        "firstSeason": 2022,
+        "lastSeason": 2025,
+        "active": false,
+        "startKnown": true,
+        "value": 3177.0,
+        "display": "3,177"
+      },
+      "b": {
+        "id": "242775",
+        "league": "nwsl",
+        "name": "Tziarra King",
+        "position": "F",
+        "team": {
+          "id": "15363",
+          "seasonYear": 2024,
+          "abbr": "SEA",
+          "name": "Seattle Reign FC",
+          "color": "292431"
+        },
+        "firstSeason": 2021,
+        "lastSeason": 2024,
+        "active": false,
+        "startKnown": true,
+        "value": 3173.0,
+        "display": "3,173"
+      }
+    }
+  ]
+}
