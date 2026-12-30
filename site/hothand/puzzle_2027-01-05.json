@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 1,
+  "puzzleNumber": 25,
+  "date": "2027-01-05",
+  "generatedAt": "2026-12-30T23:06:19Z",
+  "rounds": [
+    {
+      "n": 1,
+      "category": "debut",
+      "question": "Who debuted earlier?",
+      "difficulty": 0.1463,
+      "correct": "a",
+      "a": {
+        "id": "2999101",
+        "league": "wnba",
+        "name": "Jonquel Jones",
+        "position": "C",
+        "team": {
+          "id": "9",
+          "seasonYear": 2026,
+          "abbr": "NY",
+          "name": "New York Liberty",
+          "color": "86cebc"
+        },
+        "firstSeason": 2016,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 2016.0,
+        "display": "2016"
+      },
+      "b": {
+        "id": "347797",
+        "league": "nwsl",
+        "name": "Heather Gilchrist",
+        "position": "D",
+        "team": {
+          "id": "22187",
+          "seasonYear": 2026,
+          "abbr": "BAY",
+          "name": "Bay FC",
+          "color": "ff5049"
+        },
+        "firstSeason": 2026,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 2026.0,
+        "display": "2026"
+      }
+    },
+    {
+      "n": 2,
+      "category": "wnba_minutes",
+      "question": "Who has played more career minutes?",
+      "difficulty": 0.2558,
+      "correct": "a",
+      "a": {
+        "id": "4066548",
+        "league": "wnba",
+        "name": "DiJonai Carrington",
+        "position": "G",
+        "team": {
+          "id": "19",
+          "seasonYear": 2026,
+          "abbr": "CHI",
+          "name": "Chicago Sky",
+          "color": "5091cd"
+        },
+        "firstSeason": 2021,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 3414.0,
+        "display": "3,414"
+      },
+      "b": {
+        "id": "2284331",
+        "league": "wnba",
+        "name": "Emma Cannon",
+        "position": "F",
+        "team": {
+          "id": "6",
+          "seasonYear": 2026,
+          "abbr": "LA",
+          "name": "Los Angeles Sparks",
+          "color": "552583"
+        },
+        "firstSeason": 2017,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 1742.0,
+        "display": "1,742"
+      }
+    },
+    {
+      "n": 3,
+      "category": "height",
+      "question": "Who's taller?",
+      "difficulty": 0.2558,
+      "correct": "a",
+      "a": {
+        "id": "5106145",
+        "league": "wnba",
+        "name": "Darianna Littlepage-Buggs",
+        "position": "G",
+        "team": {
+          "id": "16",
+          "seasonYear": 2026,
+          "abbr": "WSH",
+          "name": "Washington Mystics",
+          "color": "e03a3e"
+        },
+        "firstSeason": 2026,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 185.42000000000002,
+        "display": "6' 1\" (185 cm)"
+      },
+      "b": {
+        "id": "219859",
+        "league": "nwsl",
+        "name": "Wang Shuang",
+        "position": "M",
+        "team": {
+          "id": "20905",
+          "seasonYear": 2023,
+          "abbr": "LOU",
+          "name": "Racing Louisville FC",
+          "color": "c5b5f2"
+        },
+        "firstSeason": 2022,
+        "lastSeason": 2023,
+        "active": false,
+        "startKnown": true,
+        "value": 165.1,
+        "display": "5' 5\" (165 cm)"
+      }
+    },
+    {
+      "n": 4,
+      "category": "nwsl_minutes",
+      "question": "Who has played more NWSL minutes since 2019?",
+      "difficulty": 0.3231,
+      "correct": "b",
+      "a": {
+        "id": "293177",
+        "league": "nwsl",
+        "name": "Brecken Mozingo",
+        "position": "F",
+        "team": {
+          "id": "19141",
+          "seasonYear": 2026,
+          "abbr": "UTA",
+          "name": "Utah Royals",
+          "color": "ae122a"
+        },
+        "firstSeason": 2024,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 2577.0,
+        "display": "2,577"
+      },
+      "b": {
+        "id": "290262",
+        "league": "nwsl",
+        "name": "Elizabeth Eddy",
+        "position": "D",
+        "team": {
+          "id": "21422",
+          "seasonYear": 2025,
+          "abbr": "LA",
+          "name": "Angel City FC",
+          "color": "202121"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2024,
+        "active": false,
+        "startKnown": false,
+        "value": 2582.0,
+        "display": "2,582"
+      }
+    },
+    {
+      "n": 5,
+      "category": "born",
+      "question": "Who's older?",
+      "difficulty": 0.2231,
+      "correct": "a",
+      "a": {
+        "id": "4398766",
+        "league": "wnba",
+        "name": "Zaay Green",
+        "position": "G",
+        "team": {
+          "id": "131935",
+          "seasonYear": 2026,
+          "abbr": "TOR",
+          "name": "Toronto Tempo",
+          "color": "33476D"
+        },
+        "firstSeason": 2026,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 11041.0,
+        "display": "Mar 25, 2000"
+      },
+      "b": {
+        "id": "360870",
+        "league": "nwsl",
+        "name": "Sami Feller",
+        "position": "M",
+        "team": {
+          "id": "15360",
+          "seasonYear": 2023,
+          "abbr": "CHI",
+          "name": "Chicago Stars FC",
+          "color": "c7102e"
+        },
+        "firstSeason": 2023,
+        "lastSeason": 2023,
+        "active": false,
+        "startKnown": true,
+        "value": 11051.0,
+        "display": "Apr 4, 2000"
+      }
+    },
+    {
+      "n": 6,
+      "category": "wnba_points",
+      "question": "Who scored more career points?",
+      "difficulty": 0.5565,
+      "correct": "b",
+      "a": {
+        "id": "3917450",
+        "league": "wnba",
+        "name": "Napheesa Collier",
+        "position": "F",
+        "team": {
+          "id": "8",
+          "seasonYear": 2026,
+          "abbr": "MIN",
+          "name": "Minnesota Lynx",
+          "color": "266092"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 3810.0,
+        "display": "3,810"
+      },
+      "b": {
+        "id": "3904577",
+        "league": "wnba",
+        "name": "Arike Ogunbowale",
+        "position": "G",
+        "team": {
+          "id": "3",
+          "seasonYear": 2026,
+          "abbr": "DAL",
+          "name": "Dallas Wings",
+          "color": "002b5c"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 5136.0,
+        "display": "5,136"
+      }
+    },
+    {
+      "n": 7,
+      "category": "wnba_ppg",
+      "question": "Who averaged more points per game?",
+      "difficulty": 0.2281,
+      "correct": "a",
+      "a": {
+        "id": "2566106",
+        "league": "wnba",
+        "name": "Dearica Hamby",
+        "position": "F",
+        "team": {
+          "id": "6",
+          "seasonYear": 2026,
+          "abbr": "LA",
+          "name": "Los Angeles Sparks",
+          "color": "552583"
+        },
+        "firstSeason": 2015,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 11.512254901960784,
+        "display": "11.5"
+      },
+      "b": {
+        "id": "4281190",
+        "league": "wnba",
+        "name": "Dana Evans",
+        "position": "G",
+        "team": {
+          "id": "17",
+          "seasonYear": 2026,
+          "abbr": "LV",
+          "name": "Las Vegas Aces",
+          "color": "a7a8aa"
+        },
+        "firstSeason": 2021,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 6.101010101010101,
+        "display": "6.1"
+      }
+    },
+    {
+      "n": 8,
+      "category": "wnba_points",
+      "question": "Who scored more career points?",
+      "difficulty": 0.5647,
+      "correct": "a",
+      "a": {
+        "id": "4398915",
+        "league": "wnba",
+        "name": "Naz Hillmon",
+        "position": "F",
+        "team": {
+          "id": "20",
+          "seasonYear": 2026,
+          "abbr": "ATL",
+          "name": "Atlanta Dream",
+          "color": "e31837"
+        },
+        "firstSeason": 2022,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 1314.0,
+        "display": "1,314"
+      },
+      "b": {
+        "id": "4398729",
+        "league": "wnba",
+        "name": "Emily Engstler",
+        "position": "F",
+        "team": {
+          "id": "132052",
+          "seasonYear": 2026,
+          "abbr": "POR",
+          "name": "Portland Fire",
+          "color": "cee5eb"
+        },
+        "firstSeason": 2022,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 991.0,
+        "display": "991"
+      }
+    },
+    {
+      "n": 9,
+      "category": "born",
+      "question": "Who's older?",
+      "difficulty": 0.3383,
+      "correct": "a",
+      "a": {
+        "id": "331323",
+        "league": "nwsl",
+        "name": "Nicki Hern\u00e1ndez",
+        "position": "D",
+        "team": {
+          "id": "131562",
+          "seasonYear": 2026,
+          "abbr": "BOS",
+          "name": "Boston Legacy FC",
+          "color": "00FF00"
+        },
+        "firstSeason": 2026,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 10639.0,
+        "display": "Feb 17, 1999"
+      },
+      "b": {
+        "id": "263902",
+        "league": "nwsl",
+        "name": "Yazmeen Ryan",
+        "position": "F",
+        "team": {
+          "id": "17346",
+          "seasonYear": 2026,
+          "abbr": "HOU",
+          "name": "Houston Dash",
+          "color": "ff6900"
+        },
+        "firstSeason": 2021,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 10647.0,
+        "display": "Feb 25, 1999"
+      }
+    },
+    {
+      "n": 10,
+      "category": "wnba_ppg",
+      "question": "Who averaged more points per game?",
+      "difficulty": 0.7094,
+      "correct": "a",
+      "a": {
+        "id": "3058895",
+        "league": "wnba",
+        "name": "Brionna Jones",
+        "position": "F",
+        "team": {
+          "id": "20",
+          "seasonYear": 2026,
+          "abbr": "ATL",
+          "name": "Atlanta Dream",
+          "color": "e31837"
+        },
+        "firstSeason": 2017,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 10.4375,
+        "display": "10.4"
+      },
+      "b": {
+        "id": "2566081",
+        "league": "wnba",
+        "name": "Elizabeth Williams",
+        "position": "C",
+        "team": {
+          "id": "19",
+          "seasonYear": 2026,
+          "abbr": "CHI",
+          "name": "Chicago Sky",
+          "color": "5091cd"
+        },
+        "firstSeason": 2015,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 8.211229946524064,
+        "display": "8.2"
+      }
+    },
+    {
+      "n": 11,
+      "category": "nwsl_minutes",
+      "question": "Who has played more NWSL minutes since 2019?",
+      "difficulty": 0.5788,
+      "correct": "b",
+      "a": {
+        "id": "262043",
+        "league": "nwsl",
+        "name": "Taylor Wood",
+        "position": "M",
+        "team": {
+          "id": "15360",
+          "seasonYear": 2026,
+          "abbr": "CHI",
+          "name": "Chicago Stars FC",
+          "color": "c7102e"
+        },
+        "firstSeason": 2022,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 4839.0,
+        "display": "4,839"
+      },
+      "b": {
+        "id": "255570",
+        "league": "nwsl",
+        "name": "Gunnhildur Yrsa Jonsdottir",
+        "position": "M",
+        "team": {
+          "id": "18206",
+          "seasonYear": 2022,
+          "abbr": "ORL",
+          "name": "Orlando Pride",
+          "color": "c5b5f2"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2022,
+        "active": false,
+        "startKnown": false,
+        "value": 4844.0,
+        "display": "4,844"
+      }
+    },
+    {
+      "n": 12,
+      "category": "wnba_ppg",
+      "question": "Who averaged more points per game?",
+      "difficulty": 0.7072,
+      "correct": "a",
+      "a": {
+        "id": "3904576",
+        "league": "wnba",
+        "name": "Marina Mabrey",
+        "position": "G",
+        "team": {
+          "id": "131935",
+          "seasonYear": 2026,
+          "abbr": "TOR",
+          "name": "Toronto Tempo",
+          "color": "33476D"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 13.540229885057471,
+        "display": "13.5"
+      },
+      "b": {
+        "id": "3142010",
+        "league": "wnba",
+        "name": "Azura Stevens",
+        "position": "F",
+        "team": {
+          "id": "19",
+          "seasonYear": 2026,
+          "abbr": "CHI",
+          "name": "Chicago Sky",
+          "color": "5091cd"
+        },
+        "firstSeason": 2018,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 10.15079365079365,
+        "display": "10.2"
+      }
+    },
+    {
+      "n": 13,
+      "category": "height",
+      "question": "Who's taller?",
+      "difficulty": 0.7396,
+      "correct": "b",
+      "a": {
+        "id": "43770",
+        "league": "nwsl",
+        "name": "Sophia Wilson",
+        "position": "F",
+        "team": {
+          "id": "15362",
+          "seasonYear": 2026,
+          "abbr": "POR",
+          "name": "Portland Thorns FC",
+          "color": "000000"
+        },
+        "firstSeason": 2021,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 167.64000000000001,
+        "display": "5' 6\" (168 cm)"
+      },
+      "b": {
+        "id": "245674",
+        "league": "nwsl",
+        "name": "Julie James",
+        "position": "M",
+        "team": {
+          "id": "15364",
+          "seasonYear": 2019,
+          "abbr": "GFC",
+          "name": "Gotham FC",
+          "color": "a9f1fd"
+        },
+        "firstSeason": 2019,
+        "lastSeason": 2019,
+        "active": false,
+        "startKnown": false,
+        "value": 175.26,
+        "display": "5' 9\" (175 cm)"
+      }
+    },
+    {
+      "n": 14,
+      "category": "debut",
+      "question": "Who debuted earlier?",
+      "difficulty": 1.0,
+      "correct": "b",
+      "a": {
+        "id": "4399342",
+        "league": "wnba",
+        "name": "Lexi Held",
+        "position": "G",
+        "team": {
+          "id": "131935",
+          "seasonYear": 2026,
+          "abbr": "TOR",
+          "name": "Toronto Tempo",
+          "color": "33476D"
+        },
+        "firstSeason": 2025,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 2025.0,
+        "display": "2025"
+      },
+      "b": {
+        "id": "328589",
+        "league": "nwsl",
+        "name": "Landy Mertz",
+        "position": "M",
+        "team": {
+          "id": "15366",
+          "seasonYear": 2024,
+          "abbr": "NC",
+          "name": "North Carolina Courage",
+          "color": "ab0033"
+        },
+        "firstSeason": 2024,
+        "lastSeason": 2024,
+        "active": false,
+        "startKnown": true,
+        "value": 2024.0,
+        "display": "2024"
+      }
+    },
+    {
+      "n": 15,
+      "category": "wnba_points",
+      "question": "Who scored more career points?",
+      "difficulty": 0.8766,
+      "correct": "b",
+      "a": {
+        "id": "3142255",
+        "league": "wnba",
+        "name": "Monique Billings",
+        "position": "F",
+        "team": {
+          "id": "5",
+          "seasonYear": 2026,
+          "abbr": "IND",
+          "name": "Indiana Fever",
+          "color": "002d62"
+        },
+        "firstSeason": 2018,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 1783.0,
+        "display": "1,783"
+      },
+      "b": {
+        "id": "3142055",
+        "league": "wnba",
+        "name": "Myisha Hines-Allen",
+        "position": "F",
+        "team": {
+          "id": "5",
+          "seasonYear": 2026,
+          "abbr": "IND",
+          "name": "Indiana Fever",
+          "color": "002d62"
+        },
+        "firstSeason": 2018,
+        "lastSeason": 2026,
+        "active": true,
+        "startKnown": true,
+        "value": 2017.0,
+        "display": "2,017"
+      }
+    }
+  ]
+}
